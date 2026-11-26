@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "crystaloptimizer",
+  "version": "${version}",
+  "name": "Crystal Optimizer",
+  "description": "Rimuove subito lato client l'end crystal che colpisci, senza aspettare la risposta del server.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.crystalopt.CrystalOptimizerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
